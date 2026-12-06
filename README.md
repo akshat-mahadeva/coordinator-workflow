@@ -1,5 +1,40 @@
 # claude-antigravity-workflow
 
+**In plain words:** Claude Code acts as the team lead. It plans the work, checks it and saves it. Antigravity is the helper that writes the code. Simple jobs go to Antigravity's cheaper models, and Claude does the thinking and the checking. That saves your Claude usage and keeps the quality high.
+
+## Quick start: let Claude set it up for you
+
+You don't need to know how any of this works. You need:
+1. [Claude Code](https://claude.com/claude-code), installed and signed in.
+2. [Antigravity](https://antigravity.google), installed and signed in, so the `agy` command works in your terminal.
+
+Open Claude Code in your project folder and paste this:
+
+```text
+Set up the Claude Code + Antigravity workflow from
+https://github.com/akshat-mahadeva/claude-antigravity-workflow in this project.
+
+1. Read that repo's README, then copy AGENTS.md, CLAUDE.md, the .ai/ folder and the
+   .claude/skills/ folder into this project. If a file with the same name already
+   exists, show me the difference and ask before changing it.
+2. Install the antigravity-cli skill from https://github.com/scarletkc/agents into
+   .claude/skills/antigravity-cli (tell me what you download first).
+3. Look at this project and fill in every placeholder for me (<your-repo>, <app-dir>,
+   <build command>, <check command>, <your-name>, <your-email>). Ask me about
+   anything you can't work out.
+4. Check that `agy` works. Then show me the exact permission lines Antigravity needs
+   in ~/.gemini/antigravity-cli/settings.json for this project, and let me approve or
+   add them myself.
+5. Try it: give Antigravity one tiny, harmless task (for example, add a comment to a
+   README). Then review its change, explain each step to me in simple words and undo
+   the test change.
+Explain what you are doing as you go, in plain language.
+```
+
+After that, ask Claude for things as usual ("add a dark mode", "fix this bug"). Claude plans, hands the coding to Antigravity, checks the result and tells you what changed.
+
+## How it works
+
 A lightweight multi-agent workflow template for running **Claude Code as lead** and **Antigravity CLI (`agy`) as coder** on any codebase, coordinated through shared memory in `.ai/`.
 
 - **Claude Code (lead):** triages requests, slices context, writes bounded handoff specs, reviews diffs, runs final verification, and owns all git operations (branching, committing, PRs, merges).
@@ -39,7 +74,7 @@ User request
 - Antigravity CLI (`agy`)
 - The [`antigravity-cli` skill](https://github.com/scarletkc/agents) (Apache-2.0, by scarletkc), installed into `.claude/skills/antigravity-cli` in your repository. Install it from the upstream repository rather than copying it from here.
 
-## Setup
+## Manual setup (if you prefer to do it yourself)
 
 1. Copy the contents of this repository into the root of `<your-repo>`:
    - `AGENTS.md` and `CLAUDE.md`
