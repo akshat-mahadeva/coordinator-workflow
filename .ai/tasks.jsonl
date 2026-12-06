@@ -1,0 +1,1 @@
+{"id": "example-01", "title": "Add empty-state banner to settings panel", "status": "open", "files": ["src/ui/settings.tsx", "src/ui/settings.test.tsx"], "notes": "Sample task; see .ai/handoff/EXAMPLE.md"}
