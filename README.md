@@ -30,7 +30,7 @@ Open Claude Code in your project folder and paste this:
 
 ```text
 Set up the Claude Code + Antigravity workflow from
-https://github.com/akshat-mahadeva/claude-antigravity-workflow in this project.
+https://github.com/akshat-mahadeva/coordinator-workflow in this project.
 
 1. Read that repo's README, then copy AGENTS.md, CLAUDE.md, the .ai/ folder and the
    .claude/skills/ folder into this project. If a file with the same name already
