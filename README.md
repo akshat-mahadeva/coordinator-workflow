@@ -1,4 +1,22 @@
-# claude-antigravity-workflow
+# CLI coordination skills for Codex, Claude Code and Antigravity
+
+Use a shared task note to hand off work without re-briefing every agent from scratch. You can coordinate from a terminal, or from ChatGPT/Dot when it has approved access to that terminal. Each CLI keeps its own login and session. There is no automatic cross-provider messaging or one-click Dot connector.
+
+## Start here
+
+1. Check that `codex`, `claude`, and `agy` are available where you intend to run them. Use the native sign-in and permission prompts. You can start with any two.
+2. Read or copy the three standalone `SKILL.md` folders into your chosen agent's supported skill location. If your client does not load these as skills, point it at the relevant file directly. Keep private task records in your own workspace, not in this public repo.
+3. Try the READY commands in a disposable directory, then run [one tiny handoff](examples/cli-handoff.md). Give one CLI the task and a second CLI the diff and acceptance check. The coordinator verifies the result before marking it complete.
+
+| Skill | Use it for |
+| --- | --- |
+| [CLI coordination](skills/cli-coordination/SKILL.md) | Task briefs, scope, switching workers, and independent review |
+| [Provider commands](skills/cli-provider-commands/SKILL.md) | CLI flags, read-only smoke checks, and exact session resume |
+| [Session checkpoints](skills/cli-session-checkpoint/SKILL.md) | Context, quota, model effort, and stopping a stalled run |
+
+The original Claude-led setup is kept below for users of the earlier two-tool layout. It is not required for the coordination skills above.
+
+## Original Claude Code + Antigravity workflow
 
 **In plain words:** Claude Code acts as the team lead. It plans the work, checks it and saves it. Antigravity is the helper that writes the code. Simple jobs go to Antigravity's cheaper models, and Claude does the thinking and the checking. That saves your Claude usage and keeps the quality high.
 
